@@ -20,10 +20,9 @@ the system locale. The dashboard follows the browser language.
 Requires Node.js 20+ and Claude Code. From any terminal (PowerShell, cmd, bash):
 
 ```sh
-# from a local checkout (use your actual path):
-claude plugin marketplace add C:\path\to\taskwake     # or /path/to/taskwake
-# or from a git remote:
-# claude plugin marketplace add https://github.com/<you>/taskwake
+claude plugin marketplace add https://github.com/Mira190/taskwake
+# or from a local checkout (use your actual path):
+# claude plugin marketplace add C:\path\to\taskwake     # or /path/to/taskwake
 
 claude plugin install taskwake@taskwake
 ```
